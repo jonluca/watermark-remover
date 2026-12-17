@@ -9,7 +9,8 @@ jobs:
       matrix:
         node-version: [18.x, "26.15.1"]
 
-    runs-on: ubuntu-latest
+    # Ubuntu 26.04 denies qpdf access to the extensionless temp files used by the tests.
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v3
